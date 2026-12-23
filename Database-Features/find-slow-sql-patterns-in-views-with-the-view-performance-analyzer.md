@@ -33,7 +33,7 @@ Running the analyzer requires little effort: it consists of a single `SELECT` st
 
 ### Step 2: Read the result
 
-The result contains one row per place, and the most important rows come first. For example, take this view:
+The result contains one row per finding location, and the most important rows come first. For example, take this view:
 
 ```sql
 CREATE VIEW SALES.V_CUSTOMER_ORDERS AS
