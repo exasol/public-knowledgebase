@@ -1,4 +1,4 @@
-# Find slow SQL patterns in views with the View Performance Analyzer
+# Find SQL patterns that can slow down views with the View Performance Analyzer
 
 ## Problem
 
