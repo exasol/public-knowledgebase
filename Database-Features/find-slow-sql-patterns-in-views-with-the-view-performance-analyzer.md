@@ -2,7 +2,7 @@
 
 ## Problem
 
-Experience from many upgrades from version 7 to 2025.1.x and higher, and from many migrations to Exasol, shows: views that are kept unchanged usually still work, but a one-time check and a few small changes can make an already very fast database even faster.
+Experience from many upgrades from version 7 to 2025.1.x and later, and from many migrations to Exasol, shows: views that are kept unchanged usually still work, but a one-time check and a few small changes can make an already very fast database even faster.
 
 Check your views if one of the following points applies to you:
 
