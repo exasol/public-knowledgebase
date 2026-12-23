@@ -8,7 +8,7 @@ Check your views if one of the following points applies to you:
 
 - **You have used Exasol since version 6 or 7.** Your views can contain constructs that were recommended at that time to make queries faster, for example `ORDER BY FALSE` to force a materialization. The optimizer and the query compiler of the releases 2025.1.x and higher are designed for maximum performance. Such a workaround is often no longer needed and can even make queries slower.
 - **You have migrated to Exasol from another database.** Views that were copied 1:1 from Oracle, SQL Server, Teradata, or another database may run in Exasol, but this does not mean that they are written in the best way for Exasol.
-- **Your developers write their own views.** Views are often written by many people over many years. As long as the result is correct, a slow view often goes unnoticed, but it can slow down every query that uses it.
+- **Your developers write their own views.** Views are often written by many people over many years. A slow view may go unnoticed as long as it returns the correct results, even though it can slow down every query that uses it.
 - **Queries that use your views are slow or need a lot of TEMP DB RAM**, and you do not know where to start.
 
 ## Solution
