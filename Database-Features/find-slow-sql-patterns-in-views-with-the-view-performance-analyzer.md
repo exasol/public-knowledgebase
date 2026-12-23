@@ -19,7 +19,7 @@ The effort is small: it is a single SELECT statement for Exasol releases 2025.1.
 
 ### Disclaimer
 
-**IMPORTANT: THIS TOOL IS ONLY AN AID! EXASOL GIVES NO WARRANTY OF ANY KIND! YOU MUST TEST EVERY CHANGE YOURSELF BEFORE YOU USE IT IN PRODUCTION!**
+**IMPORTANT: THIS TOOL IS PROVIDED AS AN AID ONLY! EXASOL PROVIDES NO WARRANTY OF ANY KIND! YOU MUST TEST EVERY CHANGE YOURSELF BEFORE USING IT IN PRODUCTION!**
 
 - Exasol gives no warranty and accepts no liability, neither for the scripts, their results, and their recommendations, nor for wrong query results or wrong data caused by changed views or insufficient tests.
 - If you change a view or rewrite a query, you must test it thoroughly yourself and check that the results are still correct for your business. Only then use it in production.
