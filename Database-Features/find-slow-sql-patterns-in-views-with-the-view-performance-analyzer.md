@@ -15,7 +15,7 @@ Check your views if one of the following points applies to you:
 
 Use the [View Performance Analyzer](https://github.com/exasol/exa-toolbox/tree/master/view_performance_analyzer). We developed it for this purpose: it checks the definitions of all views in your database for SQL patterns that can slow down queries. For each finding, it shows the location in the view, an explanation, and a suggested solution.
 
-The effort is small: it is a single SELECT statement for Exasol releases 2025.1.x and higher. It reads only the view definitions in the system tables, not your data, and it changes nothing. Every query that uses an improved view can benefit from it.
+Running the analyzer requires little effort: it consists of a single `SELECT` statement for Exasol releases 2025.1.x and later. It reads only the view definitions in the system tables, not your data, and makes no changes. Every query that uses an improved view can benefit from it.
 
 ### Disclaimer
 
