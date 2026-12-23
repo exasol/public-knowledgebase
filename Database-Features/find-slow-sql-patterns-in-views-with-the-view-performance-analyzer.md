@@ -22,7 +22,7 @@ Running the analyzer requires little effort: it consists of a single `SELECT` st
 **IMPORTANT: THIS TOOL IS PROVIDED AS AN AID ONLY! EXASOL PROVIDES NO WARRANTY OF ANY KIND! YOU MUST TEST EVERY CHANGE YOURSELF BEFORE USING IT IN PRODUCTION!**
 
 - Exasol gives no warranty and accepts no liability, neither for the scripts, their results, and their recommendations, nor for wrong query results or wrong data caused by changed views or insufficient tests.
-- If you change a view or rewrite a query, you must test it thoroughly yourself and check that the results are still correct for your business. Only then use it in production.
+- If you change a view or rewrite a query, you must test it thoroughly and verify that the results are still correct for your business requirements before using it in production.
 - The analyzer may miss problems or report findings that are not actual problems (false positives). There is no guarantee that it identifies every problem or that every finding indicates a real problem.
 
 ### Step 1: Run the analyzer
