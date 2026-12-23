@@ -23,7 +23,7 @@ The effort is small: it is a single SELECT statement for Exasol releases 2025.1.
 
 - Exasol gives no warranty and accepts no liability, neither for the scripts, their results, and their recommendations, nor for wrong query results or wrong data caused by changed views or insufficient tests.
 - If you change a view or rewrite a query, you must test it thoroughly yourself and check that the results are still correct for your business. Only then use it in production.
-- The analyzer can miss problems, and it can report places that are not a problem (false positives). There is no guarantee that it finds everything or that every finding is a real problem.
+- The analyzer may miss problems or report findings that are not actual problems (false positives). There is no guarantee that it identifies every problem or that every finding indicates a real problem.
 
 ### Step 1: Run the analyzer
 
