@@ -82,8 +82,7 @@ jdbc:exa:exadb.example.com:8563;onconnect=CONTROL SET JOIN OPTIMIZER LEGACY
 Server=exadb.example.com;Port=8563;onconnect=CONTROL SET JOIN OPTIMIZER LEGACY
 ```
 
-This changes the join optimizer for that session. The `LEGACY` syntax shown here is documented for Exasol 8 and later. 
-See [Join optimizer settings](https://docs.exasol.com/db/latest/changelogs/12517.htm). On database versions supporting [optimizer query prefixes](https://docs.exasol.com/db/latest/changelogs/27990.htm), an explicit prefix can override the session's optimizer selection for an individual query.
+This changes the join optimizer for that session. The `LEGACY` syntax shown here is documented for Exasol 8 and later. See [Join optimizer settings](https://docs.exasol.com/db/latest/changelogs/12517.htm). On database versions supporting [optimizer query prefixes](https://docs.exasol.com/db/latest/changelogs/27990.htm), an explicit prefix can override the session's optimizer selection for an individual query.
 
 `OnConnect` provides session initialization. Applications can change settings later in the session. To remove the initialization, remove the added properties from the connection configuration and recreate the affected connections.
 
