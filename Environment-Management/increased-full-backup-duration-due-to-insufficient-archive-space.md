@@ -48,7 +48,7 @@ Ask the hardware team to review controller and disk errors, degraded arrays or r
 
 ## References
 
-* [Backup essentials](https://docs.exasol.com/db/latest/administration/on-premise/backup_restore/backup_essentials.htm)
-* [Backup disk space calculation](https://docs.exasol.com/db/latest/administration/on-premise/backup_restore/backup_disk_space.htm)
+- [Backup essentials](https://docs.exasol.com/db/latest/administration/on-premise/backup_restore/backup_essentials.htm)
+- [Backup disk space calculation](https://docs.exasol.com/db/latest/administration/on-premise/backup_restore/backup_disk_space.htm)
 
 *We appreciate your input! Share your knowledge by contributing to the Knowledge Base directly in [GitHub](https://github.com/exasol/public-knowledgebase).*
