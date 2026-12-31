@@ -13,10 +13,10 @@ Below is my python script which works fine when I ran it in Python console:
 CREATE OR REPLACE PYTHON SCALAR SCRIPT eur_to_usd(priceval DECIMAL(18,2)) RETURNS DECIMAL(18,2) AS  
 import urllib  
 import json  
-s = urllib.urlopen('https://free.currconv.com/api/v7/convert?q=EUR_USD&compact=ultra&apiKey=2e3983a73cac34f7c737').read()  
+s = urllib.urlopen('https://allratestoday.com/api/compat/exchangerate-host/convert?from=EUR&to=USD').read()  
 data = json.loads(s)  
 def run(ctx):  
-return ctx.priceval * decimal.Decimal(data['EUR_USD'])  
+return ctx.priceval * decimal.Decimal(data['result'])  
 /  
 
 select fruits.*,eur_to_usd(price) from fruits
